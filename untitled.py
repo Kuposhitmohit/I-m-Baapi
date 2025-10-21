@@ -36,7 +36,7 @@ screen = pg.display.set_mode((screen_width,screen_height))
 running = True
 while running:
     for event in pg.event.get():
-        print(event)
+        #print(event)
         if event.type == pg.QUIT:
             running = False
     screen.fill(Blue)
